@@ -284,8 +284,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 3.66,
-  "latest_seen": "2026-12-02T08:27:27.181997+00:00"
+  "latest_fair": 3.42,
+  "latest_seen": "2026-12-03T05:52:56.199699+00:00"
  },
  "ae3429e95ee704c7fd001cade20072d0|sport888|h2h|Tennessee Titans": {
   "sport": "NFL",
@@ -341,81 +341,24 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 3.06,
-  "latest_seen": "2026-12-02T08:27:27.181997+00:00"
+  "latest_fair": 2.91,
+  "latest_seen": "2026-12-03T05:52:56.199699+00:00"
  },
- "5facc89070f97fbf6de9a946d1560265|sport888|h2h|Charlotte Hornets": {
-  "sport": "NBA",
-  "sport_key": "basketball_nba",
-  "market_key": "h2h",
-  "market": "Match odds",
-  "event": "Boston Celtics v Charlotte Hornets",
-  "start": "2026-12-03T00:40:00Z",
-  "selection": "Charlotte Hornets",
-  "book": "888sport",
-  "odds": 6.0,
-  "fair": 5.71,
-  "edge": 5.08,
-  "books": 11,
-  "detected": "2026-12-02T00:41:38.489737+00:00",
-  "first_seen": "2026-12-02T00:41:38.489738+00:00",
-  "model_version": "1.0",
-  "scanner_config": "cfg-e8080b68",
-  "min_edge_at_detection": 2.0,
-  "config": {
-   "min_edge": 2.0,
-   "max_edge": 12.0,
-   "min_books": 6,
-   "min_books_by_market": {
-    "spreads": 8
-   },
-   "max_odds": 6.0,
-   "min_hours": 2.0,
-   "max_per_sport": 15,
-   "max_price_age_min": 20.0,
-   "markets": [
-    "h2h",
-    "totals",
-    "spreads"
-   ],
-   "competitions": [
-    "tennis_atp",
-    "tennis_wta",
-    "basketball_nba",
-    "icehockey_nhl",
-    "americanfootball_nfl",
-    "cricket",
-    "darts",
-    "snooker"
-   ],
-   "exchanges_excluded": [
-    "betfair_ex_uk",
-    "betfair_ex_au",
-    "betfair_ex_eu",
-    "matchbook",
-    "smarkets",
-    "betdaq"
-   ]
-  },
-  "close_status": "pending",
-  "latest_fair": 5.52,
-  "latest_seen": "2026-12-02T08:27:27.181997+00:00"
- },
- "8a7c76b3c978cbf6c99ae29602b9aae8|virginbet|totals|Over 6.5": {
+ "dd28115fbbeed2d203efbb2758f54bbe|virginbet|totals|Over 6.5": {
   "sport": "NHL",
   "sport_key": "icehockey_nhl",
   "market_key": "totals",
   "market": "Totals",
-  "event": "St Louis Blues v Pittsburgh Penguins",
-  "start": "2026-12-03T01:10:00Z",
+  "event": "Edmonton Oilers v Washington Capitals",
+  "start": "2026-12-04T01:10:00Z",
   "selection": "Over 6.5",
   "book": "Virgin Bet",
-  "odds": 2.23,
-  "fair": 2.0,
-  "edge": 11.5,
-  "books": 8,
-  "detected": "2026-12-02T00:41:38.489756+00:00",
-  "first_seen": "2026-12-02T00:41:38.489757+00:00",
+  "odds": 2.14,
+  "fair": 1.98,
+  "edge": 8.08,
+  "books": 9,
+  "detected": "2026-12-03T05:52:56.199603+00:00",
+  "first_seen": "2026-12-03T05:52:56.199607+00:00",
   "model_version": "1.0",
   "scanner_config": "cfg-e8080b68",
   "min_edge_at_detection": 2.0,
@@ -455,138 +398,24 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 2.11,
-  "latest_seen": "2026-12-02T08:27:27.181997+00:00"
+  "latest_fair": 2.0,
+  "latest_seen": "2026-12-03T05:52:56.199699+00:00"
  },
- "f25c768a00d5a173b1e5e22a7176427c|betway|h2h|Toronto Raptors": {
-  "sport": "NBA",
-  "sport_key": "basketball_nba",
-  "market_key": "h2h",
-  "market": "Match odds",
-  "event": "San Antonio Spurs v Toronto Raptors",
-  "start": "2026-12-03T01:10:00Z",
-  "selection": "Toronto Raptors",
-  "book": "Betway",
-  "odds": 6.0,
-  "fair": 5.52,
-  "edge": 8.7,
-  "books": 20,
-  "detected": "2026-12-02T08:27:27.181786+00:00",
-  "first_seen": "2026-12-02T08:27:27.181791+00:00",
-  "model_version": "1.0",
-  "scanner_config": "cfg-e8080b68",
-  "min_edge_at_detection": 2.0,
-  "config": {
-   "min_edge": 2.0,
-   "max_edge": 12.0,
-   "min_books": 6,
-   "min_books_by_market": {
-    "spreads": 8
-   },
-   "max_odds": 6.0,
-   "min_hours": 2.0,
-   "max_per_sport": 15,
-   "max_price_age_min": 20.0,
-   "markets": [
-    "h2h",
-    "totals",
-    "spreads"
-   ],
-   "competitions": [
-    "tennis_atp",
-    "tennis_wta",
-    "basketball_nba",
-    "icehockey_nhl",
-    "americanfootball_nfl",
-    "cricket",
-    "darts",
-    "snooker"
-   ],
-   "exchanges_excluded": [
-    "betfair_ex_uk",
-    "betfair_ex_au",
-    "betfair_ex_eu",
-    "matchbook",
-    "smarkets",
-    "betdaq"
-   ]
-  },
-  "close_status": "pending",
-  "latest_fair": 5.56,
-  "latest_seen": "2026-12-02T08:27:27.181997+00:00"
- },
- "08eea00093454e2dd82966653810392e|unibet_uk|h2h|Brooklyn Nets": {
-  "sport": "NBA",
-  "sport_key": "basketball_nba",
-  "market_key": "h2h",
-  "market": "Match odds",
-  "event": "Oklahoma City Thunder v Brooklyn Nets",
-  "start": "2026-12-03T01:10:00Z",
-  "selection": "Brooklyn Nets",
-  "book": "Unibet (UK)",
-  "odds": 5.6,
-  "fair": 5.39,
-  "edge": 3.9,
-  "books": 20,
-  "detected": "2026-12-02T08:27:27.181865+00:00",
-  "first_seen": "2026-12-02T08:27:27.181868+00:00",
-  "model_version": "1.0",
-  "scanner_config": "cfg-e8080b68",
-  "min_edge_at_detection": 2.0,
-  "config": {
-   "min_edge": 2.0,
-   "max_edge": 12.0,
-   "min_books": 6,
-   "min_books_by_market": {
-    "spreads": 8
-   },
-   "max_odds": 6.0,
-   "min_hours": 2.0,
-   "max_per_sport": 15,
-   "max_price_age_min": 20.0,
-   "markets": [
-    "h2h",
-    "totals",
-    "spreads"
-   ],
-   "competitions": [
-    "tennis_atp",
-    "tennis_wta",
-    "basketball_nba",
-    "icehockey_nhl",
-    "americanfootball_nfl",
-    "cricket",
-    "darts",
-    "snooker"
-   ],
-   "exchanges_excluded": [
-    "betfair_ex_uk",
-    "betfair_ex_au",
-    "betfair_ex_eu",
-    "matchbook",
-    "smarkets",
-    "betdaq"
-   ]
-  },
-  "close_status": "pending",
-  "latest_fair": 5.41,
-  "latest_seen": "2026-12-02T08:27:27.181997+00:00"
- },
- "be2d10da3652e53c2cbb8a42c29a9e3e|livescorebet|h2h|Sacramento Kings": {
-  "sport": "NBA",
-  "sport_key": "basketball_nba",
-  "market_key": "h2h",
-  "market": "Match odds",
-  "event": "Phoenix Suns v Sacramento Kings",
-  "start": "2026-12-03T02:10:00Z",
-  "selection": "Sacramento Kings",
+ "886cd34ea2a2246465c928c58db9bf31|livescorebet|totals|Over 6.5": {
+  "sport": "NHL",
+  "sport_key": "icehockey_nhl",
+  "market_key": "totals",
+  "market": "Totals",
+  "event": "Vegas Golden Knights v Utah Mammoth",
+  "start": "2026-12-04T03:10:00Z",
+  "selection": "Over 6.5",
   "book": "LiveScore Bet",
-  "odds": 4.4,
-  "fair": 4.31,
-  "edge": 2.09,
-  "books": 19,
-  "detected": "2026-12-02T08:27:27.181904+00:00",
-  "first_seen": "2026-12-02T08:27:27.181907+00:00",
+  "odds": 2.15,
+  "fair": 2.05,
+  "edge": 4.88,
+  "books": 9,
+  "detected": "2026-12-03T05:52:56.199672+00:00",
+  "first_seen": "2026-12-03T05:52:56.199674+00:00",
   "model_version": "1.0",
   "scanner_config": "cfg-e8080b68",
   "min_edge_at_detection": 2.0,
@@ -626,7 +455,7 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 4.31,
-  "latest_seen": "2026-12-02T08:27:27.181997+00:00"
+  "latest_fair": 2.06,
+  "latest_seen": "2026-12-03T05:52:56.199699+00:00"
  }
 }
