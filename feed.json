@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-03T05:52:56.199709+00:00",
+ "updated": "2026-12-03T13:05:28.148667+00:00",
  "scanned": {
   "events": 54,
-  "selections": 141,
+  "selections": 136,
   "sports": 6,
   "by_market": {
-   "h2h": 101,
-   "totals": 36,
-   "spreads": 4
+   "h2h": 104,
+   "totals": 32
   },
   "stale_dropped": 0
  },
@@ -50,6 +49,59 @@
  },
  "bets": [
   {
+   "sport": "NBA",
+   "market": "Match odds",
+   "event": "Portland Trail Blazers v Utah Jazz",
+   "start": "2026-12-04T03:10:00Z",
+   "selection": "Utah Jazz",
+   "book": "Betway",
+   "odds": 4.5,
+   "fair": 4.25,
+   "books": 20,
+   "detected": "2026-12-03T13:05:27.413625+00:00",
+   "link": "https://betway.com/en/sports/evt/17565946"
+  },
+  {
+   "sport": "One Day Internationals",
+   "market": "Match odds",
+   "event": "South Africa v Bangladesh",
+   "start": "2026-12-04T11:30:00Z",
+   "selection": "Bangladesh",
+   "book": "Grosvenor",
+   "odds": 6.0,
+   "fair": 5.82,
+   "books": 12,
+   "detected": "2026-12-03T13:05:27.786870+00:00",
+   "link": "https://www.grosvenorcasinos.com/sport#event/1026752444",
+   "also": [
+    {
+     "book": "LiveScore Bet",
+     "odds": 6.0
+    },
+    {
+     "book": "Virgin Bet",
+     "odds": 6.0
+    },
+    {
+     "book": "BoyleSports",
+     "odds": 6.0
+    }
+   ]
+  },
+  {
+   "sport": "Test Matches",
+   "market": "Match odds",
+   "event": "Australia v New Zealand",
+   "start": "2026-12-09T02:20:00Z",
+   "selection": "New Zealand",
+   "book": "BoyleSports",
+   "odds": 2.88,
+   "fair": 2.77,
+   "books": 12,
+   "detected": "2026-12-03T13:05:27.963054+00:00",
+   "link": "https://www.boylesports.com/sports/cricket/event/international-test-cricket/australia-v-new-zealand"
+  },
+  {
    "sport": "NHL",
    "market": "Totals",
    "event": "Edmonton Oilers v Washington Capitals",
@@ -57,18 +109,33 @@
    "selection": "Over 6.5",
    "book": "Virgin Bet",
    "odds": 2.14,
-   "fair": 1.98,
-   "books": 9,
-   "detected": "2026-12-03T05:52:56.198737+00:00",
+   "fair": 2.0,
+   "books": 7,
+   "detected": "2026-12-03T13:05:28.147607+00:00",
    "link": "https://www.virginbet.com/sports/ice-hockey/nhl/edmonton-oilers-washington-capitals/SBTE_2_1028410016",
    "also": [
     {
      "book": "LiveScore Bet",
      "odds": 2.14
-    },
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Toronto Maple Leafs v Florida Panthers",
+   "start": "2026-12-04T00:10:00Z",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.25,
+   "fair": 2.11,
+   "books": 6,
+   "detected": "2026-12-03T13:05:28.146444+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/toronto-maple-leafs-florida-panthers/SBTE_2_1028410112",
+   "also": [
     {
-     "book": "Grosvenor",
-     "odds": 2.02
+     "book": "Virgin Bet",
+     "odds": 2.25
     }
    ]
   },
@@ -80,9 +147,9 @@
    "selection": "Over 6.5",
    "book": "LiveScore Bet",
    "odds": 2.15,
-   "fair": 2.05,
-   "books": 9,
-   "detected": "2026-12-03T05:52:56.199337+00:00",
+   "fair": 2.02,
+   "books": 7,
+   "detected": "2026-12-03T13:05:28.148207+00:00",
    "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/vegas-golden-knights-utah-mammoth/SBTE_2_1028410007",
    "also": [
     {
