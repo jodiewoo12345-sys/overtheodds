@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T06:33:42.499628+00:00",
+ "updated": "2026-12-04T19:35:15.348344+00:00",
  "scanned": {
-  "events": 41,
-  "selections": 108,
+  "events": 53,
+  "selections": 140,
   "sports": 6,
   "by_market": {
-   "h2h": 78,
-   "totals": 30
+   "h2h": 100,
+   "totals": 40
   },
   "stale_dropped": 0
  },
@@ -49,65 +49,6 @@
  },
  "bets": [
   {
-   "sport": "NFL",
-   "market": "Match odds",
-   "event": "New York Giants v San Francisco 49ers",
-   "start": "2026-12-06T18:00:00Z",
-   "selection": "New York Giants",
-   "book": "Betway",
-   "odds": 3.65,
-   "fair": 3.54,
-   "books": 16,
-   "detected": "2026-12-04T06:33:41.168391+00:00",
-   "link": "https://betway.com/en/sports/evt/17551682"
-  },
-  {
-   "sport": "NBA",
-   "market": "Match odds",
-   "event": "Dallas Mavericks v San Antonio Spurs",
-   "start": "2026-12-05T02:40:00Z",
-   "selection": "Dallas Mavericks",
-   "book": "888sport",
-   "odds": 4.0,
-   "fair": 3.81,
-   "books": 18,
-   "detected": "2026-12-04T06:33:41.458639+00:00",
-   "link": "https://www.888sport.com/basketball/united-states/nba/san-antonio-spurs-dallas-mavericks-e-8663155/",
-   "also": [
-    {
-     "book": "William Hill",
-     "odds": 4.0
-    }
-   ]
-  },
-  {
-   "sport": "One Day Internationals",
-   "market": "Match odds",
-   "event": "South Africa v Bangladesh",
-   "start": "2026-12-04T11:30:00Z",
-   "selection": "Bangladesh",
-   "book": "Grosvenor",
-   "odds": 6.0,
-   "fair": 5.82,
-   "books": 12,
-   "detected": "2026-12-04T06:33:41.874920+00:00",
-   "link": "https://www.grosvenorcasinos.com/sport#event/1026752444",
-   "also": [
-    {
-     "book": "LiveScore Bet",
-     "odds": 6.0
-    },
-    {
-     "book": "Virgin Bet",
-     "odds": 6.0
-    },
-    {
-     "book": "BoyleSports",
-     "odds": 6.0
-    }
-   ]
-  },
-  {
    "sport": "NHL",
    "market": "Totals",
    "event": "Vancouver Canucks v Buffalo Sabres",
@@ -115,9 +56,9 @@
    "selection": "Over 6.5",
    "book": "LiveScore Bet",
    "odds": 2.1,
-   "fair": 1.94,
-   "books": 9,
-   "detected": "2026-12-04T06:33:42.498954+00:00",
+   "fair": 1.91,
+   "books": 8,
+   "detected": "2026-12-04T19:35:15.346775+00:00",
    "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/vancouver-canucks-buffalo-sabres/SBTE_2_1028410032",
    "also": [
     {
@@ -126,6 +67,67 @@
     },
     {
      "book": "Grosvenor",
+     "odds": 1.97
+    },
+    {
+     "book": "Casumo",
+     "odds": 1.95
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "New York Islanders v San Jose Sharks",
+   "start": "2026-12-05T00:10:00Z",
+   "selection": "Under 6.5",
+   "book": "888sport",
+   "odds": 2.0,
+   "fair": 1.87,
+   "books": 8,
+   "detected": "2026-12-04T19:35:15.346484+00:00",
+   "link": "https://www.888sport.com/ice-hockey/united-states/nhl/san-jose-sharks-new-york-islanders-e-7953895/",
+   "also": [
+    {
+     "book": "William Hill",
+     "odds": 2.0
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Anaheim Ducks v Seattle Kraken",
+   "start": "2026-12-05T03:10:00Z",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.02,
+   "fair": 1.9,
+   "books": 8,
+   "detected": "2026-12-04T19:35:15.346949+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/anaheim-ducks-seattle-kraken/SBTE_2_1028410024",
+   "also": [
+    {
+     "book": "Virgin Bet",
+     "odds": 2.02
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Vancouver Canucks v Buffalo Sabres",
+   "start": "2026-12-05T02:10:00Z",
+   "selection": "Under 6.5",
+   "book": "888sport",
+   "odds": 2.0,
+   "fair": 1.89,
+   "books": 8,
+   "detected": "2026-12-04T19:35:15.346796+00:00",
+   "link": "https://www.888sport.com/ice-hockey/united-states/nhl/buffalo-sabres-vancouver-canucks-e-7953889/",
+   "also": [
+    {
+     "book": "William Hill",
      "odds": 2.0
     }
    ]
@@ -136,29 +138,35 @@
    "event": "New York Islanders v San Jose Sharks",
    "start": "2026-12-05T00:10:00Z",
    "selection": "Over 6.5",
-   "book": "Grosvenor",
+   "book": "LiveScore Bet",
    "odds": 2.08,
-   "fair": 1.94,
-   "books": 9,
-   "detected": "2026-12-04T06:33:42.498561+00:00",
-   "link": "https://www.grosvenorcasinos.com/sport#event/1028410040"
+   "fair": 1.97,
+   "books": 8,
+   "detected": "2026-12-04T19:35:15.346452+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/new-york-islanders-san-jos%C3%A9-sharks/SBTE_2_1028410040",
+   "also": [
+    {
+     "book": "Virgin Bet",
+     "odds": 2.08
+    }
+   ]
   },
   {
    "sport": "NHL",
    "market": "Totals",
    "event": "Anaheim Ducks v Seattle Kraken",
    "start": "2026-12-05T03:10:00Z",
-   "selection": "Over 6.5",
-   "book": "LiveScore Bet",
-   "odds": 2.02,
+   "selection": "Under 6.5",
+   "book": "888sport",
+   "odds": 2.0,
    "fair": 1.92,
-   "books": 10,
-   "detected": "2026-12-04T06:33:42.499185+00:00",
-   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/anaheim-ducks-seattle-kraken/SBTE_2_1028410024",
+   "books": 8,
+   "detected": "2026-12-04T19:35:15.346966+00:00",
+   "link": "https://www.888sport.com/ice-hockey/united-states/nhl/seattle-kraken-anaheim-ducks-e-7953963/",
    "also": [
     {
-     "book": "Virgin Bet",
-     "odds": 2.02
+     "book": "William Hill",
+     "odds": 2.0
     }
    ]
   }

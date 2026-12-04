@@ -284,8 +284,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 3.44,
-  "latest_seen": "2026-12-04T06:33:42.499615+00:00"
+  "latest_fair": 3.4,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
  },
  "ae3429e95ee704c7fd001cade20072d0|sport888|h2h|Tennessee Titans": {
   "sport": "NFL",
@@ -341,8 +341,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 2.77,
-  "latest_seen": "2026-12-04T06:33:42.499615+00:00"
+  "latest_fair": 2.83,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
  },
  "d003f52d8a4b00654c263fd0162d8c0d|grosvenor|h2h|Bangladesh": {
   "sport": "One Day Internationals",
@@ -455,8 +455,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 3.01,
-  "latest_seen": "2026-12-04T06:33:42.499615+00:00"
+  "latest_fair": 3.13,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
  },
  "a5495c3360b3bb13da76ba23a675c9ef|betway|h2h|New York Giants": {
   "sport": "NFL",
@@ -512,8 +512,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 3.55,
-  "latest_seen": "2026-12-04T06:33:42.499615+00:00"
+  "latest_fair": 3.64,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
  },
  "efc7c7c4a8de1f77ebb8ecd5d7282038|sport888|h2h|Dallas Mavericks": {
   "sport": "NBA",
@@ -569,8 +569,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 3.81,
-  "latest_seen": "2026-12-04T06:33:42.499615+00:00"
+  "latest_fair": 3.69,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
  },
  "5752b61ba32837f68f50dbf83aee464f|livescorebet|totals|Over 6.5": {
   "sport": "NHL",
@@ -626,8 +626,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 1.94,
-  "latest_seen": "2026-12-04T06:33:42.499615+00:00"
+  "latest_fair": 2.01,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
  },
  "218a62ec819ad6431dd5dc200d9159ff|grosvenor|totals|Over 6.5": {
   "sport": "NHL",
@@ -683,8 +683,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 1.94,
-  "latest_seen": "2026-12-04T06:33:42.499615+00:00"
+  "latest_fair": 2.05,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
  },
  "e3f669dd03b3990212177a5202480869|livescorebet|totals|Over 6.5": {
   "sport": "NHL",
@@ -740,7 +740,235 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 1.92,
-  "latest_seen": "2026-12-04T06:33:42.499615+00:00"
+  "latest_fair": 1.99,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
+ },
+ "218a62ec819ad6431dd5dc200d9159ff|sport888|totals|Under 6.5": {
+  "sport": "NHL",
+  "sport_key": "icehockey_nhl",
+  "market_key": "totals",
+  "market": "Totals",
+  "event": "New York Islanders v San Jose Sharks",
+  "start": "2026-12-05T00:10:00Z",
+  "selection": "Under 6.5",
+  "book": "888sport",
+  "odds": 2.0,
+  "fair": 1.87,
+  "edge": 6.95,
+  "books": 8,
+  "detected": "2026-12-04T19:35:15.348259+00:00",
+  "first_seen": "2026-12-04T19:35:15.348261+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 1.95,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
+ },
+ "5752b61ba32837f68f50dbf83aee464f|sport888|totals|Under 6.5": {
+  "sport": "NHL",
+  "sport_key": "icehockey_nhl",
+  "market_key": "totals",
+  "market": "Totals",
+  "event": "Vancouver Canucks v Buffalo Sabres",
+  "start": "2026-12-05T02:10:00Z",
+  "selection": "Under 6.5",
+  "book": "888sport",
+  "odds": 2.0,
+  "fair": 1.89,
+  "edge": 5.82,
+  "books": 8,
+  "detected": "2026-12-04T19:35:15.348297+00:00",
+  "first_seen": "2026-12-04T19:35:15.348298+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 1.99,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
+ },
+ "218a62ec819ad6431dd5dc200d9159ff|livescorebet|totals|Over 6.5": {
+  "sport": "NHL",
+  "sport_key": "icehockey_nhl",
+  "market_key": "totals",
+  "market": "Totals",
+  "event": "New York Islanders v San Jose Sharks",
+  "start": "2026-12-05T00:10:00Z",
+  "selection": "Over 6.5",
+  "book": "LiveScore Bet",
+  "odds": 2.08,
+  "fair": 1.97,
+  "edge": 5.58,
+  "books": 8,
+  "detected": "2026-12-04T19:35:15.348309+00:00",
+  "first_seen": "2026-12-04T19:35:15.348311+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 2.05,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
+ },
+ "e3f669dd03b3990212177a5202480869|sport888|totals|Under 6.5": {
+  "sport": "NHL",
+  "sport_key": "icehockey_nhl",
+  "market_key": "totals",
+  "market": "Totals",
+  "event": "Anaheim Ducks v Seattle Kraken",
+  "start": "2026-12-05T03:10:00Z",
+  "selection": "Under 6.5",
+  "book": "888sport",
+  "odds": 2.0,
+  "fair": 1.92,
+  "edge": 4.17,
+  "books": 8,
+  "detected": "2026-12-04T19:35:15.348321+00:00",
+  "first_seen": "2026-12-04T19:35:15.348322+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 2.01,
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
  }
 }
