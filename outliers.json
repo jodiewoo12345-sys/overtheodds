@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "sport": "NHL",
+  "event": "New York Islanders v San Jose Sharks",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "LiveScore Bet",
+  "odds": 2.2,
+  "fair": 1.94,
+  "edge": 13.3,
+  "books": 9,
+  "start": "2026-12-05T00:10:00Z",
+  "seen": "2026-12-04T06:33:42.498537+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "New York Islanders v San Jose Sharks",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "Virgin Bet",
+  "odds": 2.2,
+  "fair": 1.94,
+  "edge": 13.3,
+  "books": 9,
+  "start": "2026-12-05T00:10:00Z",
+  "seen": "2026-12-04T06:33:42.498553+00:00"
+ }
+]

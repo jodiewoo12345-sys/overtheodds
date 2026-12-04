@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T13:05:28.148667+00:00",
+ "updated": "2026-12-04T06:33:42.499628+00:00",
  "scanned": {
-  "events": 54,
-  "selections": 136,
+  "events": 41,
+  "selections": 108,
   "sports": 6,
   "by_market": {
-   "h2h": 104,
-   "totals": 32
+   "h2h": 78,
+   "totals": 30
   },
   "stale_dropped": 0
  },
@@ -49,17 +49,36 @@
  },
  "bets": [
   {
+   "sport": "NFL",
+   "market": "Match odds",
+   "event": "New York Giants v San Francisco 49ers",
+   "start": "2026-12-06T18:00:00Z",
+   "selection": "New York Giants",
+   "book": "Betway",
+   "odds": 3.65,
+   "fair": 3.54,
+   "books": 16,
+   "detected": "2026-12-04T06:33:41.168391+00:00",
+   "link": "https://betway.com/en/sports/evt/17551682"
+  },
+  {
    "sport": "NBA",
    "market": "Match odds",
-   "event": "Portland Trail Blazers v Utah Jazz",
-   "start": "2026-12-04T03:10:00Z",
-   "selection": "Utah Jazz",
-   "book": "Betway",
-   "odds": 4.5,
-   "fair": 4.25,
-   "books": 20,
-   "detected": "2026-12-03T13:05:27.413625+00:00",
-   "link": "https://betway.com/en/sports/evt/17565946"
+   "event": "Dallas Mavericks v San Antonio Spurs",
+   "start": "2026-12-05T02:40:00Z",
+   "selection": "Dallas Mavericks",
+   "book": "888sport",
+   "odds": 4.0,
+   "fair": 3.81,
+   "books": 18,
+   "detected": "2026-12-04T06:33:41.458639+00:00",
+   "link": "https://www.888sport.com/basketball/united-states/nba/san-antonio-spurs-dallas-mavericks-e-8663155/",
+   "also": [
+    {
+     "book": "William Hill",
+     "odds": 4.0
+    }
+   ]
   },
   {
    "sport": "One Day Internationals",
@@ -71,7 +90,7 @@
    "odds": 6.0,
    "fair": 5.82,
    "books": 12,
-   "detected": "2026-12-03T13:05:27.786870+00:00",
+   "detected": "2026-12-04T06:33:41.874920+00:00",
    "link": "https://www.grosvenorcasinos.com/sport#event/1026752444",
    "also": [
     {
@@ -89,72 +108,57 @@
    ]
   },
   {
-   "sport": "Test Matches",
-   "market": "Match odds",
-   "event": "Australia v New Zealand",
-   "start": "2026-12-09T02:20:00Z",
-   "selection": "New Zealand",
-   "book": "BoyleSports",
-   "odds": 2.88,
-   "fair": 2.77,
-   "books": 12,
-   "detected": "2026-12-03T13:05:27.963054+00:00",
-   "link": "https://www.boylesports.com/sports/cricket/event/international-test-cricket/australia-v-new-zealand"
-  },
-  {
    "sport": "NHL",
    "market": "Totals",
-   "event": "Edmonton Oilers v Washington Capitals",
-   "start": "2026-12-04T01:10:00Z",
+   "event": "Vancouver Canucks v Buffalo Sabres",
+   "start": "2026-12-05T02:10:00Z",
    "selection": "Over 6.5",
-   "book": "Virgin Bet",
-   "odds": 2.14,
-   "fair": 2.0,
-   "books": 7,
-   "detected": "2026-12-03T13:05:28.147607+00:00",
-   "link": "https://www.virginbet.com/sports/ice-hockey/nhl/edmonton-oilers-washington-capitals/SBTE_2_1028410016",
+   "book": "LiveScore Bet",
+   "odds": 2.1,
+   "fair": 1.94,
+   "books": 9,
+   "detected": "2026-12-04T06:33:42.498954+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/vancouver-canucks-buffalo-sabres/SBTE_2_1028410032",
    "also": [
     {
-     "book": "LiveScore Bet",
-     "odds": 2.14
+     "book": "Virgin Bet",
+     "odds": 2.1
+    },
+    {
+     "book": "Grosvenor",
+     "odds": 2.0
     }
    ]
   },
   {
    "sport": "NHL",
    "market": "Totals",
-   "event": "Toronto Maple Leafs v Florida Panthers",
-   "start": "2026-12-04T00:10:00Z",
+   "event": "New York Islanders v San Jose Sharks",
+   "start": "2026-12-05T00:10:00Z",
    "selection": "Over 6.5",
-   "book": "LiveScore Bet",
-   "odds": 2.25,
-   "fair": 2.11,
-   "books": 6,
-   "detected": "2026-12-03T13:05:28.146444+00:00",
-   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/toronto-maple-leafs-florida-panthers/SBTE_2_1028410112",
-   "also": [
-    {
-     "book": "Virgin Bet",
-     "odds": 2.25
-    }
-   ]
+   "book": "Grosvenor",
+   "odds": 2.08,
+   "fair": 1.94,
+   "books": 9,
+   "detected": "2026-12-04T06:33:42.498561+00:00",
+   "link": "https://www.grosvenorcasinos.com/sport#event/1028410040"
   },
   {
    "sport": "NHL",
    "market": "Totals",
-   "event": "Vegas Golden Knights v Utah Mammoth",
-   "start": "2026-12-04T03:10:00Z",
+   "event": "Anaheim Ducks v Seattle Kraken",
+   "start": "2026-12-05T03:10:00Z",
    "selection": "Over 6.5",
    "book": "LiveScore Bet",
-   "odds": 2.15,
-   "fair": 2.02,
-   "books": 7,
-   "detected": "2026-12-03T13:05:28.148207+00:00",
-   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/vegas-golden-knights-utah-mammoth/SBTE_2_1028410007",
+   "odds": 2.02,
+   "fair": 1.92,
+   "books": 10,
+   "detected": "2026-12-04T06:33:42.499185+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/anaheim-ducks-seattle-kraken/SBTE_2_1028410024",
    "also": [
     {
      "book": "Virgin Bet",
-     "odds": 2.15
+     "odds": 2.02
     }
    ]
   }
@@ -17421,6 +17425,114 @@
    "fair": 4.31,
    "edge": 2.09,
    "books": 19,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "loss",
+   "stake": 10.0,
+   "profit": -10.0,
+   "won": false
+  },
+  {
+   "pick_id": "dd28115fbbeed2d203efbb2758f54bbe|virginbet|totals|Over 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "Edmonton Oilers v Washington Capitals",
+   "market": "Totals",
+   "date": "2026-12-04",
+   "detected": "2026-12-03T05:52:56.199603+00:00",
+   "selection": "Over 6.5",
+   "book": "Virgin Bet",
+   "odds": 2.14,
+   "fair": 1.98,
+   "edge": 8.08,
+   "books": 9,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "loss",
+   "stake": 10.0,
+   "profit": -10.0,
+   "won": false
+  },
+  {
+   "pick_id": "886cd34ea2a2246465c928c58db9bf31|livescorebet|totals|Over 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "Vegas Golden Knights v Utah Mammoth",
+   "market": "Totals",
+   "date": "2026-12-04",
+   "detected": "2026-12-03T05:52:56.199672+00:00",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.15,
+   "fair": 2.05,
+   "edge": 4.88,
+   "books": 9,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "win",
+   "stake": 10.0,
+   "profit": 11.5,
+   "won": true
+  },
+  {
+   "pick_id": "c2d0bca6e7481862bbe33b6af92850ed|betway|h2h|Utah Jazz",
+   "sport": "NBA",
+   "league": "basketball_nba",
+   "event": "Portland Trail Blazers v Utah Jazz",
+   "market": "Match odds",
+   "date": "2026-12-04",
+   "detected": "2026-12-03T13:05:28.148475+00:00",
+   "selection": "Utah Jazz",
+   "book": "Betway",
+   "odds": 4.5,
+   "fair": 4.25,
+   "edge": 5.88,
+   "books": 20,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "loss",
+   "stake": 10.0,
+   "profit": -10.0,
+   "won": false
+  },
+  {
+   "pick_id": "235055b9975e567062ba6e5a554560c6|livescorebet|totals|Over 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "Toronto Maple Leafs v Florida Panthers",
+   "market": "Totals",
+   "date": "2026-12-04",
+   "detected": "2026-12-03T13:05:28.148621+00:00",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.25,
+   "fair": 2.11,
+   "edge": 6.64,
+   "books": 6,
    "close": 0,
    "close_books": 0,
    "close_minutes": null,
