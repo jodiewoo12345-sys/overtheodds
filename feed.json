@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-04T19:35:15.348344+00:00",
+ "updated": "2026-12-05T14:53:02.894960+00:00",
  "scanned": {
-  "events": 53,
-  "selections": 140,
+  "events": 54,
+  "selections": 170,
   "sports": 6,
   "by_market": {
-   "h2h": 100,
-   "totals": 40
+   "h2h": 104,
+   "totals": 62,
+   "spreads": 4
   },
   "stale_dropped": 0
  },
@@ -51,122 +52,160 @@
   {
    "sport": "NHL",
    "market": "Totals",
-   "event": "Vancouver Canucks v Buffalo Sabres",
-   "start": "2026-12-05T02:10:00Z",
+   "event": "Pittsburgh Penguins v New Jersey Devils",
+   "start": "2026-12-05T20:10:00Z",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.17,
+   "fair": 1.96,
+   "books": 7,
+   "detected": "2026-12-05T14:53:02.892832+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/pittsburgh-penguins-new-jersey-devils/SBTE_2_1028410020",
+   "also": [
+    {
+     "book": "Virgin Bet",
+     "odds": 2.17
+    },
+    {
+     "book": "Grosvenor",
+     "odds": 2.05
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Vegas Golden Knights v Winnipeg Jets",
+   "start": "2026-12-06T00:10:00Z",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.23,
+   "fair": 2.03,
+   "books": 7,
+   "detected": "2026-12-05T14:53:02.893865+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/vegas-golden-knights-winnipeg-jets/SBTE_2_1028410051",
+   "also": [
+    {
+     "book": "Virgin Bet",
+     "odds": 2.23
+    },
+    {
+     "book": "Grosvenor",
+     "odds": 2.1
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Los Angeles Kings v Utah Mammoth",
+   "start": "2026-12-06T03:10:00Z",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.25,
+   "fair": 2.11,
+   "books": 7,
+   "detected": "2026-12-05T14:53:02.894464+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/los-angeles-kings-utah-mammoth/SBTE_2_1028410003",
+   "also": [
+    {
+     "book": "Virgin Bet",
+     "odds": 2.25
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Pittsburgh Penguins v New Jersey Devils",
+   "start": "2026-12-05T20:10:00Z",
+   "selection": "Under 6.5",
+   "book": "William Hill",
+   "odds": 2.0,
+   "fair": 1.9,
+   "books": 7,
+   "detected": "2026-12-05T14:53:02.892874+00:00",
+   "link": "https://sports.williamhill.com/betting/en-gb/ice-hockey/OB_EV40500615/new-jersey-devils-pittsburgh-penguins",
+   "also": [
+    {
+     "book": "888sport",
+     "odds": 2.0
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Carolina Hurricanes v Toronto Maple Leafs",
+   "start": "2026-12-06T00:10:00Z",
    "selection": "Over 6.5",
    "book": "LiveScore Bet",
    "odds": 2.1,
-   "fair": 1.91,
+   "fair": 2.0,
    "books": 8,
-   "detected": "2026-12-04T19:35:15.346775+00:00",
-   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/vancouver-canucks-buffalo-sabres/SBTE_2_1028410032",
+   "detected": "2026-12-05T14:53:02.893489+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/carolina-hurricanes-toronto-maple-leafs/SBTE_2_1028410053",
    "also": [
     {
      "book": "Virgin Bet",
      "odds": 2.1
-    },
-    {
-     "book": "Grosvenor",
-     "odds": 1.97
-    },
-    {
-     "book": "Casumo",
-     "odds": 1.95
     }
    ]
   },
   {
    "sport": "NHL",
    "market": "Totals",
-   "event": "New York Islanders v San Jose Sharks",
-   "start": "2026-12-05T00:10:00Z",
+   "event": "Calgary Flames v Washington Capitals",
+   "start": "2026-12-05T20:40:00Z",
+   "selection": "Over 6.5",
+   "book": "Virgin Bet",
+   "odds": 2.2,
+   "fair": 2.11,
+   "books": 7,
+   "detected": "2026-12-05T14:53:02.893069+00:00",
+   "link": "https://www.virginbet.com/sports/ice-hockey/nhl/calgary-flames-washington-capitals/SBTE_2_1028410014",
+   "also": [
+    {
+     "book": "LiveScore Bet",
+     "odds": 2.2
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Vegas Golden Knights v Winnipeg Jets",
+   "start": "2026-12-06T00:10:00Z",
+   "selection": "Under 6.5",
+   "book": "William Hill",
+   "odds": 1.91,
+   "fair": 1.84,
+   "books": 7,
+   "detected": "2026-12-05T14:53:02.893889+00:00",
+   "link": "https://sports.williamhill.com/betting/en-gb/ice-hockey/OB_EV40544305/winnipeg-jets-vegas-golden-knights",
+   "also": [
+    {
+     "book": "888sport",
+     "odds": 1.91
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Carolina Hurricanes v Toronto Maple Leafs",
+   "start": "2026-12-06T00:10:00Z",
    "selection": "Under 6.5",
    "book": "888sport",
-   "odds": 2.0,
+   "odds": 1.91,
    "fair": 1.87,
    "books": 8,
-   "detected": "2026-12-04T19:35:15.346484+00:00",
-   "link": "https://www.888sport.com/ice-hockey/united-states/nhl/san-jose-sharks-new-york-islanders-e-7953895/",
+   "detected": "2026-12-05T14:53:02.893512+00:00",
+   "link": "https://www.888sport.com/ice-hockey/united-states/nhl/toronto-maple-leafs-carolina-hurricanes-e-7953868/",
    "also": [
     {
      "book": "William Hill",
-     "odds": 2.0
-    }
-   ]
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Anaheim Ducks v Seattle Kraken",
-   "start": "2026-12-05T03:10:00Z",
-   "selection": "Over 6.5",
-   "book": "LiveScore Bet",
-   "odds": 2.02,
-   "fair": 1.9,
-   "books": 8,
-   "detected": "2026-12-04T19:35:15.346949+00:00",
-   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/anaheim-ducks-seattle-kraken/SBTE_2_1028410024",
-   "also": [
-    {
-     "book": "Virgin Bet",
-     "odds": 2.02
-    }
-   ]
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Vancouver Canucks v Buffalo Sabres",
-   "start": "2026-12-05T02:10:00Z",
-   "selection": "Under 6.5",
-   "book": "888sport",
-   "odds": 2.0,
-   "fair": 1.89,
-   "books": 8,
-   "detected": "2026-12-04T19:35:15.346796+00:00",
-   "link": "https://www.888sport.com/ice-hockey/united-states/nhl/buffalo-sabres-vancouver-canucks-e-7953889/",
-   "also": [
-    {
-     "book": "William Hill",
-     "odds": 2.0
-    }
-   ]
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "New York Islanders v San Jose Sharks",
-   "start": "2026-12-05T00:10:00Z",
-   "selection": "Over 6.5",
-   "book": "LiveScore Bet",
-   "odds": 2.08,
-   "fair": 1.97,
-   "books": 8,
-   "detected": "2026-12-04T19:35:15.346452+00:00",
-   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/new-york-islanders-san-jos%C3%A9-sharks/SBTE_2_1028410040",
-   "also": [
-    {
-     "book": "Virgin Bet",
-     "odds": 2.08
-    }
-   ]
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Anaheim Ducks v Seattle Kraken",
-   "start": "2026-12-05T03:10:00Z",
-   "selection": "Under 6.5",
-   "book": "888sport",
-   "odds": 2.0,
-   "fair": 1.92,
-   "books": 8,
-   "detected": "2026-12-04T19:35:15.346966+00:00",
-   "link": "https://www.888sport.com/ice-hockey/united-states/nhl/seattle-kraken-anaheim-ducks-e-7953963/",
-   "also": [
-    {
-     "book": "William Hill",
-     "odds": 2.0
+     "odds": 1.91
     }
    ]
   }
@@ -17541,6 +17580,222 @@
    "fair": 2.11,
    "edge": 6.64,
    "books": 6,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "loss",
+   "stake": 10.0,
+   "profit": -10.0,
+   "won": false
+  },
+  {
+   "pick_id": "efc7c7c4a8de1f77ebb8ecd5d7282038|sport888|h2h|Dallas Mavericks",
+   "sport": "NBA",
+   "league": "basketball_nba",
+   "event": "Dallas Mavericks v San Antonio Spurs",
+   "market": "Match odds",
+   "date": "2026-12-05",
+   "detected": "2026-12-04T06:33:42.499516+00:00",
+   "selection": "Dallas Mavericks",
+   "book": "888sport",
+   "odds": 4.0,
+   "fair": 3.81,
+   "edge": 4.99,
+   "books": 18,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "loss",
+   "stake": 10.0,
+   "profit": -10.0,
+   "won": false
+  },
+  {
+   "pick_id": "5752b61ba32837f68f50dbf83aee464f|livescorebet|totals|Over 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "Vancouver Canucks v Buffalo Sabres",
+   "market": "Totals",
+   "date": "2026-12-05",
+   "detected": "2026-12-04T06:33:42.499566+00:00",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.1,
+   "fair": 1.94,
+   "edge": 8.25,
+   "books": 9,
+   "close": 2.01,
+   "close_books": 8,
+   "close_minutes": 36.1,
+   "close_status": "final",
+   "close_attempts": 1,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "win",
+   "stake": 10.0,
+   "profit": 11.0,
+   "won": true
+  },
+  {
+   "pick_id": "218a62ec819ad6431dd5dc200d9159ff|grosvenor|totals|Over 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "New York Islanders v San Jose Sharks",
+   "market": "Totals",
+   "date": "2026-12-05",
+   "detected": "2026-12-04T06:33:42.499584+00:00",
+   "selection": "Over 6.5",
+   "book": "Grosvenor",
+   "odds": 2.08,
+   "fair": 1.94,
+   "edge": 7.22,
+   "books": 9,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "loss",
+   "stake": 10.0,
+   "profit": -10.0,
+   "won": false
+  },
+  {
+   "pick_id": "e3f669dd03b3990212177a5202480869|livescorebet|totals|Over 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "Anaheim Ducks v Seattle Kraken",
+   "market": "Totals",
+   "date": "2026-12-05",
+   "detected": "2026-12-04T06:33:42.499600+00:00",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.02,
+   "fair": 1.92,
+   "edge": 5.21,
+   "books": 10,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "win",
+   "stake": 10.0,
+   "profit": 10.2,
+   "won": true
+  },
+  {
+   "pick_id": "218a62ec819ad6431dd5dc200d9159ff|sport888|totals|Under 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "New York Islanders v San Jose Sharks",
+   "market": "Totals",
+   "date": "2026-12-05",
+   "detected": "2026-12-04T19:35:15.348259+00:00",
+   "selection": "Under 6.5",
+   "book": "888sport",
+   "odds": 2.0,
+   "fair": 1.87,
+   "edge": 6.95,
+   "books": 8,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "win",
+   "stake": 10.0,
+   "profit": 10.0,
+   "won": true
+  },
+  {
+   "pick_id": "5752b61ba32837f68f50dbf83aee464f|sport888|totals|Under 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "Vancouver Canucks v Buffalo Sabres",
+   "market": "Totals",
+   "date": "2026-12-05",
+   "detected": "2026-12-04T19:35:15.348297+00:00",
+   "selection": "Under 6.5",
+   "book": "888sport",
+   "odds": 2.0,
+   "fair": 1.89,
+   "edge": 5.82,
+   "books": 8,
+   "close": 1.99,
+   "close_books": 8,
+   "close_minutes": 36.1,
+   "close_status": "final",
+   "close_attempts": 1,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "loss",
+   "stake": 10.0,
+   "profit": -10.0,
+   "won": false
+  },
+  {
+   "pick_id": "218a62ec819ad6431dd5dc200d9159ff|livescorebet|totals|Over 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "New York Islanders v San Jose Sharks",
+   "market": "Totals",
+   "date": "2026-12-05",
+   "detected": "2026-12-04T19:35:15.348309+00:00",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.08,
+   "fair": 1.97,
+   "edge": 5.58,
+   "books": 8,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "loss",
+   "stake": 10.0,
+   "profit": -10.0,
+   "won": false
+  },
+  {
+   "pick_id": "e3f669dd03b3990212177a5202480869|sport888|totals|Under 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "Anaheim Ducks v Seattle Kraken",
+   "market": "Totals",
+   "date": "2026-12-05",
+   "detected": "2026-12-04T19:35:15.348321+00:00",
+   "selection": "Under 6.5",
+   "book": "888sport",
+   "odds": 2.0,
+   "fair": 1.92,
+   "edge": 4.17,
+   "books": 8,
    "close": 0,
    "close_books": 0,
    "close_minutes": null,
