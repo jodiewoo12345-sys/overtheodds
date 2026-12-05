@@ -625,9 +625,15 @@
     "betdaq"
    ]
   },
-  "close_status": "pending",
+  "close_status": "final",
   "latest_fair": 2.01,
-  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00",
+  "close_attempts": 1,
+  "close": 2.01,
+  "close_books": 8,
+  "close_at": "2026-12-05T01:33:51.842206+00:00",
+  "close_minutes_before": 36.1,
+  "close_final": true
  },
  "218a62ec819ad6431dd5dc200d9159ff|grosvenor|totals|Over 6.5": {
   "sport": "NHL",
@@ -853,9 +859,15 @@
     "betdaq"
    ]
   },
-  "close_status": "pending",
+  "close_status": "final",
   "latest_fair": 1.99,
-  "latest_seen": "2026-12-04T19:35:15.348332+00:00"
+  "latest_seen": "2026-12-04T19:35:15.348332+00:00",
+  "close_attempts": 1,
+  "close": 1.99,
+  "close_books": 8,
+  "close_at": "2026-12-05T01:33:51.842206+00:00",
+  "close_minutes_before": 36.1,
+  "close_final": true
  },
  "218a62ec819ad6431dd5dc200d9159ff|livescorebet|totals|Over 6.5": {
   "sport": "NHL",
