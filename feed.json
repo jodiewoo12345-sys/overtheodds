@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T14:53:02.894960+00:00",
+ "updated": "2026-12-05T19:03:25.645609+00:00",
  "scanned": {
-  "events": 54,
-  "selections": 170,
+  "events": 60,
+  "selections": 166,
   "sports": 6,
   "by_market": {
-   "h2h": 104,
-   "totals": 62,
-   "spreads": 4
+   "h2h": 102,
+   "totals": 56,
+   "spreads": 8
   },
   "stale_dropped": 0
  },
@@ -50,86 +50,44 @@
  },
  "bets": [
   {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Pittsburgh Penguins v New Jersey Devils",
-   "start": "2026-12-05T20:10:00Z",
-   "selection": "Over 6.5",
-   "book": "LiveScore Bet",
-   "odds": 2.17,
-   "fair": 1.96,
-   "books": 7,
-   "detected": "2026-12-05T14:53:02.892832+00:00",
-   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/pittsburgh-penguins-new-jersey-devils/SBTE_2_1028410020",
+   "sport": "NFL",
+   "market": "Match odds",
+   "event": "Cleveland Browns v Cincinnati Bengals",
+   "start": "2026-12-06T18:00:00Z",
+   "selection": "Cleveland Browns",
+   "book": "888sport",
+   "odds": 4.0,
+   "fair": 3.91,
+   "books": 17,
+   "detected": "2026-12-05T19:03:24.867899+00:00",
+   "link": "https://www.888sport.com/american-football/united-states/nfl/cincinnati-bengals-cleveland-browns-e-7627997/",
    "also": [
     {
-     "book": "Virgin Bet",
-     "odds": 2.17
+     "book": "William Hill",
+     "odds": 4.0
+    }
+   ]
+  },
+  {
+   "sport": "NBA",
+   "market": "Match odds",
+   "event": "New York Knicks v Washington Wizards",
+   "start": "2026-12-06T23:10:00Z",
+   "selection": "Washington Wizards",
+   "book": "Paddy Power",
+   "odds": 5.0,
+   "fair": 4.9,
+   "books": 18,
+   "detected": "2026-12-05T19:03:24.983877+00:00",
+   "link": "https://www.paddypower.com/basketball/nba/washington-wizards-@-new-york-knicks-36394023",
+   "also": [
+    {
+     "book": "LiveScore Bet",
+     "odds": 5.0
     },
     {
-     "book": "Grosvenor",
-     "odds": 2.05
-    }
-   ]
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Vegas Golden Knights v Winnipeg Jets",
-   "start": "2026-12-06T00:10:00Z",
-   "selection": "Over 6.5",
-   "book": "LiveScore Bet",
-   "odds": 2.23,
-   "fair": 2.03,
-   "books": 7,
-   "detected": "2026-12-05T14:53:02.893865+00:00",
-   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/vegas-golden-knights-winnipeg-jets/SBTE_2_1028410051",
-   "also": [
-    {
      "book": "Virgin Bet",
-     "odds": 2.23
-    },
-    {
-     "book": "Grosvenor",
-     "odds": 2.1
-    }
-   ]
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Los Angeles Kings v Utah Mammoth",
-   "start": "2026-12-06T03:10:00Z",
-   "selection": "Over 6.5",
-   "book": "LiveScore Bet",
-   "odds": 2.25,
-   "fair": 2.11,
-   "books": 7,
-   "detected": "2026-12-05T14:53:02.894464+00:00",
-   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/los-angeles-kings-utah-mammoth/SBTE_2_1028410003",
-   "also": [
-    {
-     "book": "Virgin Bet",
-     "odds": 2.25
-    }
-   ]
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Pittsburgh Penguins v New Jersey Devils",
-   "start": "2026-12-05T20:10:00Z",
-   "selection": "Under 6.5",
-   "book": "William Hill",
-   "odds": 2.0,
-   "fair": 1.9,
-   "books": 7,
-   "detected": "2026-12-05T14:53:02.892874+00:00",
-   "link": "https://sports.williamhill.com/betting/en-gb/ice-hockey/OB_EV40500615/new-jersey-devils-pittsburgh-penguins",
-   "also": [
-    {
-     "book": "888sport",
-     "odds": 2.0
+     "odds": 5.0
     }
    ]
   },
@@ -140,72 +98,47 @@
    "start": "2026-12-06T00:10:00Z",
    "selection": "Over 6.5",
    "book": "LiveScore Bet",
-   "odds": 2.1,
-   "fair": 2.0,
-   "books": 8,
-   "detected": "2026-12-05T14:53:02.893489+00:00",
+   "odds": 2.12,
+   "fair": 2.01,
+   "books": 7,
+   "detected": "2026-12-05T19:03:25.644131+00:00",
    "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/carolina-hurricanes-toronto-maple-leafs/SBTE_2_1028410053",
    "also": [
     {
      "book": "Virgin Bet",
-     "odds": 2.1
+     "odds": 2.12
     }
    ]
   },
   {
    "sport": "NHL",
-   "market": "Totals",
-   "event": "Calgary Flames v Washington Capitals",
-   "start": "2026-12-05T20:40:00Z",
-   "selection": "Over 6.5",
-   "book": "Virgin Bet",
-   "odds": 2.2,
-   "fair": 2.11,
-   "books": 7,
-   "detected": "2026-12-05T14:53:02.893069+00:00",
-   "link": "https://www.virginbet.com/sports/ice-hockey/nhl/calgary-flames-washington-capitals/SBTE_2_1028410014",
-   "also": [
-    {
-     "book": "LiveScore Bet",
-     "odds": 2.2
-    }
-   ]
+   "market": "Match odds",
+   "event": "St Louis Blues v Nashville Predators",
+   "start": "2026-12-06T22:10:00Z",
+   "selection": "Nashville Predators",
+   "book": "Paddy Power",
+   "odds": 2.43,
+   "fair": 2.33,
+   "books": 8,
+   "detected": "2026-12-05T19:03:25.645005+00:00",
+   "link": "https://www.paddypower.com/ice-hockey/nhl/nashville-predators-@-st.-louis-blues-36400558"
   },
   {
    "sport": "NHL",
    "market": "Totals",
    "event": "Vegas Golden Knights v Winnipeg Jets",
    "start": "2026-12-06T00:10:00Z",
-   "selection": "Under 6.5",
-   "book": "William Hill",
-   "odds": 1.91,
-   "fair": 1.84,
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.2,
+   "fair": 2.11,
    "books": 7,
-   "detected": "2026-12-05T14:53:02.893889+00:00",
-   "link": "https://sports.williamhill.com/betting/en-gb/ice-hockey/OB_EV40544305/winnipeg-jets-vegas-golden-knights",
+   "detected": "2026-12-05T19:03:25.644493+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/vegas-golden-knights-winnipeg-jets/SBTE_2_1028410051",
    "also": [
     {
-     "book": "888sport",
-     "odds": 1.91
-    }
-   ]
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Carolina Hurricanes v Toronto Maple Leafs",
-   "start": "2026-12-06T00:10:00Z",
-   "selection": "Under 6.5",
-   "book": "888sport",
-   "odds": 1.91,
-   "fair": 1.87,
-   "books": 8,
-   "detected": "2026-12-05T14:53:02.893512+00:00",
-   "link": "https://www.888sport.com/ice-hockey/united-states/nhl/toronto-maple-leafs-carolina-hurricanes-e-7953868/",
-   "also": [
-    {
-     "book": "William Hill",
-     "odds": 1.91
+     "book": "Virgin Bet",
+     "odds": 2.2
     }
    ]
   }

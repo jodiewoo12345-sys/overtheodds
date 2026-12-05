@@ -285,7 +285,7 @@
   },
   "close_status": "pending",
   "latest_fair": 3.37,
-  "latest_seen": "2026-12-05T14:53:02.894945+00:00"
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
  },
  "ae3429e95ee704c7fd001cade20072d0|sport888|h2h|Tennessee Titans": {
   "sport": "NFL",
@@ -341,8 +341,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 2.82,
-  "latest_seen": "2026-12-05T14:53:02.894945+00:00"
+  "latest_fair": 2.83,
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
  },
  "d003f52d8a4b00654c263fd0162d8c0d|grosvenor|h2h|Bangladesh": {
   "sport": "One Day Internationals",
@@ -456,7 +456,7 @@
   },
   "close_status": "pending",
   "latest_fair": 3.34,
-  "latest_seen": "2026-12-05T14:53:02.894945+00:00"
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
  },
  "a5495c3360b3bb13da76ba23a675c9ef|betway|h2h|New York Giants": {
   "sport": "NFL",
@@ -512,8 +512,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 3.48,
-  "latest_seen": "2026-12-05T14:53:02.894945+00:00"
+  "latest_fair": 3.51,
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
  },
  "e801bea2525f49ff468786f9e634ef23|livescorebet|totals|Over 6.5": {
   "sport": "NHL",
@@ -626,8 +626,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 2.05,
-  "latest_seen": "2026-12-05T14:53:02.894945+00:00"
+  "latest_fair": 2.11,
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
  },
  "4c584428a1d2fa3d88888188f308bf85|livescorebet|totals|Over 6.5": {
   "sport": "NHL",
@@ -797,8 +797,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 2.07,
-  "latest_seen": "2026-12-05T14:53:02.894945+00:00"
+  "latest_fair": 2.02,
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
  },
  "67ab241d8f91e2f712554f3b544ebd0b|virginbet|totals|Over 6.5": {
   "sport": "NHL",
@@ -911,8 +911,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 1.96,
-  "latest_seen": "2026-12-05T14:53:02.894945+00:00"
+  "latest_fair": 1.9,
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
  },
  "61e8f0aa571c9388ce40cbe7af43b54b|sport888|totals|Under 6.5": {
   "sport": "NHL",
@@ -968,7 +968,178 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 1.93,
-  "latest_seen": "2026-12-05T14:53:02.894945+00:00"
+  "latest_fair": 1.98,
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
+ },
+ "b447fab53534af892f98a74eae26c1c6|sport888|h2h|Cleveland Browns": {
+  "sport": "NFL",
+  "sport_key": "americanfootball_nfl",
+  "market_key": "h2h",
+  "market": "Match odds",
+  "event": "Cleveland Browns v Cincinnati Bengals",
+  "start": "2026-12-06T18:00:00Z",
+  "selection": "Cleveland Browns",
+  "book": "888sport",
+  "odds": 4.0,
+  "fair": 3.91,
+  "edge": 2.3,
+  "books": 17,
+  "detected": "2026-12-05T19:03:25.645465+00:00",
+  "first_seen": "2026-12-05T19:03:25.645469+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 3.91,
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
+ },
+ "882987ed4060bb57d0b0e2304d93d5fd|paddypower|h2h|Washington Wizards": {
+  "sport": "NBA",
+  "sport_key": "basketball_nba",
+  "market_key": "h2h",
+  "market": "Match odds",
+  "event": "New York Knicks v Washington Wizards",
+  "start": "2026-12-06T23:10:00Z",
+  "selection": "Washington Wizards",
+  "book": "Paddy Power",
+  "odds": 5.0,
+  "fair": 4.9,
+  "edge": 2.04,
+  "books": 18,
+  "detected": "2026-12-05T19:03:25.645532+00:00",
+  "first_seen": "2026-12-05T19:03:25.645534+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 4.91,
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
+ },
+ "255113db19ec8c1f5e1c45d16b7e2469|paddypower|h2h|Nashville Predators": {
+  "sport": "NHL",
+  "sport_key": "icehockey_nhl",
+  "market_key": "h2h",
+  "market": "Match odds",
+  "event": "St Louis Blues v Nashville Predators",
+  "start": "2026-12-06T22:10:00Z",
+  "selection": "Nashville Predators",
+  "book": "Paddy Power",
+  "odds": 2.43,
+  "fair": 2.33,
+  "edge": 4.29,
+  "books": 8,
+  "detected": "2026-12-05T19:03:25.645570+00:00",
+  "first_seen": "2026-12-05T19:03:25.645571+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 2.33,
+  "latest_seen": "2026-12-05T19:03:25.645595+00:00"
  }
 }
