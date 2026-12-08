@@ -341,8 +341,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 3.52,
-  "latest_seen": "2026-12-08T17:25:57.624810+00:00"
+  "latest_fair": 3.53,
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
  },
  "9e7f936139e62bddb14a0d83ff11daa3|boylesports|h2h|Bangladesh": {
   "sport": "One Day Internationals",
@@ -456,7 +456,7 @@
   },
   "close_status": "pending",
   "latest_fair": 3.79,
-  "latest_seen": "2026-12-08T17:25:57.624810+00:00"
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
  },
  "c3b57d1696c9a70238a581ec77f73205|sport888|h2h|Memphis Grizzlies": {
   "sport": "NBA",
@@ -512,8 +512,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 4.0,
-  "latest_seen": "2026-12-08T17:25:57.624810+00:00"
+  "latest_fair": 4.17,
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
  },
  "947d073d5dc46aad70cc355322088006|livescorebet|h2h|Sri Lanka": {
   "sport": "One Day Internationals",
@@ -569,8 +569,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 5.29,
-  "latest_seen": "2026-12-08T17:25:57.624810+00:00"
+  "latest_fair": 5.31,
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
  },
  "89c99ca64e36f2b29cf3f7ddc7cdc7e1|boylesports|h2h|South Africa": {
   "sport": "Test Matches",
@@ -626,8 +626,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 2.03,
-  "latest_seen": "2026-12-08T17:25:57.624810+00:00"
+  "latest_fair": 2.02,
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
  },
  "ff2137dfd6aad32ac9b777e5ae5fafad|virginbet|totals|Over 6.5": {
   "sport": "NHL",
@@ -797,8 +797,8 @@
    ]
   },
   "close_status": "pending",
-  "latest_fair": 2.93,
-  "latest_seen": "2026-12-08T17:25:57.624810+00:00"
+  "latest_fair": 2.94,
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
  },
  "d227a4aed470de9d15141e0e5fd3191e|sport888|h2h|Atlanta Hawks": {
   "sport": "NBA",
@@ -912,7 +912,7 @@
   },
   "close_status": "pending",
   "latest_fair": 2.0,
-  "latest_seen": "2026-12-08T17:25:57.624810+00:00"
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
  },
  "76e070f14b38ca2efb76f51e4b074571|livescorebet|totals|Over 6.5": {
   "sport": "NHL",
@@ -1083,7 +1083,7 @@
   },
   "close_status": "pending",
   "latest_fair": 2.0,
-  "latest_seen": "2026-12-08T17:25:57.624810+00:00"
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
  },
  "682ca3a3a3b46db5ab6ffa4da19bf056|virginbet|totals|Over 6.5": {
   "sport": "NHL",
@@ -1197,6 +1197,177 @@
   },
   "close_status": "pending",
   "latest_fair": 2.0,
-  "latest_seen": "2026-12-08T17:25:57.624810+00:00"
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
+ },
+ "c3b57d1696c9a70238a581ec77f73205|betway|h2h|Memphis Grizzlies": {
+  "sport": "NBA",
+  "sport_key": "basketball_nba",
+  "market_key": "h2h",
+  "market": "Match odds",
+  "event": "Memphis Grizzlies v San Antonio Spurs",
+  "start": "2026-12-09T02:40:00Z",
+  "selection": "Memphis Grizzlies",
+  "book": "Betway",
+  "odds": 4.3,
+  "fair": 4.15,
+  "edge": 3.61,
+  "books": 18,
+  "detected": "2026-12-08T22:11:50.172357+00:00",
+  "first_seen": "2026-12-08T22:11:50.172361+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 4.17,
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
+ },
+ "947d073d5dc46aad70cc355322088006|skybet|h2h|Sri Lanka": {
+  "sport": "One Day Internationals",
+  "sport_key": "cricket_odi",
+  "market_key": "h2h",
+  "market": "Match odds",
+  "event": "India v Sri Lanka",
+  "start": "2026-12-13T08:30:00Z",
+  "selection": "Sri Lanka",
+  "book": "Sky Bet",
+  "odds": 5.5,
+  "fair": 5.31,
+  "edge": 3.58,
+  "books": 12,
+  "detected": "2026-12-08T22:11:50.172435+00:00",
+  "first_seen": "2026-12-08T22:11:50.172437+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 5.31,
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
+ },
+ "9d1fd3f54c81ab258ef6e2ffb752b346|ladbrokes_uk|h2h|San Jose Sharks": {
+  "sport": "NHL",
+  "sport_key": "icehockey_nhl",
+  "market_key": "h2h",
+  "market": "Match odds",
+  "event": "Los Angeles Kings v San Jose Sharks",
+  "start": "2026-12-10T02:40:00Z",
+  "selection": "San Jose Sharks",
+  "book": "Ladbrokes",
+  "odds": 2.8,
+  "fair": 2.73,
+  "edge": 2.56,
+  "books": 9,
+  "detected": "2026-12-08T22:11:50.172486+00:00",
+  "first_seen": "2026-12-08T22:11:50.172487+00:00",
+  "model_version": "1.0",
+  "scanner_config": "cfg-e8080b68",
+  "min_edge_at_detection": 2.0,
+  "config": {
+   "min_edge": 2.0,
+   "max_edge": 12.0,
+   "min_books": 6,
+   "min_books_by_market": {
+    "spreads": 8
+   },
+   "max_odds": 6.0,
+   "min_hours": 2.0,
+   "max_per_sport": 15,
+   "max_price_age_min": 20.0,
+   "markets": [
+    "h2h",
+    "totals",
+    "spreads"
+   ],
+   "competitions": [
+    "tennis_atp",
+    "tennis_wta",
+    "basketball_nba",
+    "icehockey_nhl",
+    "americanfootball_nfl",
+    "cricket",
+    "darts",
+    "snooker"
+   ],
+   "exchanges_excluded": [
+    "betfair_ex_uk",
+    "betfair_ex_au",
+    "betfair_ex_eu",
+    "matchbook",
+    "smarkets",
+    "betdaq"
+   ]
+  },
+  "close_status": "pending",
+  "latest_fair": 2.73,
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
  }
 }
