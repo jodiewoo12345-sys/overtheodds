@@ -37,5 +37,31 @@
   "books": 7,
   "start": "2026-12-06T03:10:00Z",
   "seen": "2026-12-04T19:35:15.347929+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "San Jose Sharks v Seattle Kraken",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "LiveScore Bet",
+  "odds": 2.25,
+  "fair": 2.0,
+  "edge": 12.5,
+  "books": 8,
+  "start": "2026-12-09T03:00:00Z",
+  "seen": "2026-12-08T00:18:16.055362+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "San Jose Sharks v Seattle Kraken",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "Virgin Bet",
+  "odds": 2.25,
+  "fair": 2.0,
+  "edge": 12.5,
+  "books": 8,
+  "start": "2026-12-09T03:00:00Z",
+  "seen": "2026-12-08T00:18:16.055371+00:00"
  }
 ]
