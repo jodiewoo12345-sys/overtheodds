@@ -340,9 +340,15 @@
     "betdaq"
    ]
   },
-  "close_status": "pending",
+  "close_status": "final",
   "latest_fair": 3.53,
-  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00",
+  "close_attempts": 1,
+  "close": 4.01,
+  "close_books": 14,
+  "close_at": "2026-12-09T01:55:29.410363+00:00",
+  "close_minutes_before": 24.5,
+  "close_final": true
  },
  "9e7f936139e62bddb14a0d83ff11daa3|boylesports|h2h|Bangladesh": {
   "sport": "One Day Internationals",
@@ -511,9 +517,15 @@
     "betdaq"
    ]
   },
-  "close_status": "pending",
+  "close_status": "final",
   "latest_fair": 4.17,
-  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00",
+  "close_attempts": 1,
+  "close": 4.17,
+  "close_books": 18,
+  "close_at": "2026-12-09T01:55:29.410363+00:00",
+  "close_minutes_before": 44.5,
+  "close_final": true
  },
  "947d073d5dc46aad70cc355322088006|livescorebet|h2h|Sri Lanka": {
   "sport": "One Day Internationals",
@@ -1252,9 +1264,15 @@
     "betdaq"
    ]
   },
-  "close_status": "pending",
+  "close_status": "final",
   "latest_fair": 4.17,
-  "latest_seen": "2026-12-08T22:11:50.172521+00:00"
+  "latest_seen": "2026-12-08T22:11:50.172521+00:00",
+  "close_attempts": 1,
+  "close": 4.17,
+  "close_books": 18,
+  "close_at": "2026-12-09T01:55:29.410363+00:00",
+  "close_minutes_before": 44.5,
+  "close_final": true
  },
  "947d073d5dc46aad70cc355322088006|skybet|h2h|Sri Lanka": {
   "sport": "One Day Internationals",
