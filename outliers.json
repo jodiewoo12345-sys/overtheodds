@@ -63,5 +63,57 @@
   "books": 8,
   "start": "2026-12-09T03:00:00Z",
   "seen": "2026-12-08T00:18:16.055371+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Montr\u00e9al Canadiens v Anaheim Ducks",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "Virgin Bet",
+  "odds": 2.05,
+  "fair": 1.83,
+  "edge": 12.1,
+  "books": 8,
+  "start": "2026-12-11T00:10:00Z",
+  "seen": "2026-12-09T19:39:15.834022+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Montr\u00e9al Canadiens v Anaheim Ducks",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "LiveScore Bet",
+  "odds": 2.05,
+  "fair": 1.83,
+  "edge": 12.1,
+  "books": 8,
+  "start": "2026-12-11T00:10:00Z",
+  "seen": "2026-12-09T19:39:15.834034+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Montr\u00e9al Canadiens v Anaheim Ducks",
+  "market": "Totals",
+  "selection": "Under 6.5",
+  "book": "William Hill",
+  "odds": 2.15,
+  "fair": 1.92,
+  "edge": 12.2,
+  "books": 8,
+  "start": "2026-12-11T00:10:00Z",
+  "seen": "2026-12-09T19:39:15.834060+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Montr\u00e9al Canadiens v Anaheim Ducks",
+  "market": "Totals",
+  "selection": "Under 6.5",
+  "book": "888sport",
+  "odds": 2.15,
+  "fair": 1.92,
+  "edge": 12.2,
+  "books": 8,
+  "start": "2026-12-11T00:10:00Z",
+  "seen": "2026-12-09T19:39:15.834078+00:00"
  }
 ]
