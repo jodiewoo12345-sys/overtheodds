@@ -115,5 +115,57 @@
   "books": 8,
   "start": "2026-12-11T00:10:00Z",
   "seen": "2026-12-09T19:39:15.834078+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Montr\u00e9al Canadiens v Anaheim Ducks",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "Virgin Bet",
+  "odds": 2.06,
+  "fair": 1.82,
+  "edge": 13.0,
+  "books": 10,
+  "start": "2026-12-11T00:10:00Z",
+  "seen": "2026-12-10T01:16:01.832324+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Montr\u00e9al Canadiens v Anaheim Ducks",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "LiveScore Bet",
+  "odds": 2.06,
+  "fair": 1.82,
+  "edge": 13.0,
+  "books": 10,
+  "start": "2026-12-11T00:10:00Z",
+  "seen": "2026-12-10T01:16:01.832340+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Seattle Kraken v Washington Capitals",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "Virgin Bet",
+  "odds": 2.15,
+  "fair": 1.92,
+  "edge": 12.3,
+  "books": 9,
+  "start": "2026-12-11T02:40:00Z",
+  "seen": "2026-12-10T01:16:01.834735+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Seattle Kraken v Washington Capitals",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "LiveScore Bet",
+  "odds": 2.15,
+  "fair": 1.92,
+  "edge": 12.3,
+  "books": 9,
+  "start": "2026-12-11T02:40:00Z",
+  "seen": "2026-12-10T01:16:01.834742+00:00"
  }
 ]
