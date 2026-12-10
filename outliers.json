@@ -167,5 +167,31 @@
   "books": 9,
   "start": "2026-12-11T02:40:00Z",
   "seen": "2026-12-10T01:16:01.834742+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Buffalo Sabres v Edmonton Oilers",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "Virgin Bet",
+  "odds": 2.25,
+  "fair": 2.01,
+  "edge": 12.0,
+  "books": 7,
+  "start": "2026-12-11T00:10:00Z",
+  "seen": "2026-12-10T21:36:30.353392+00:00"
+ },
+ {
+  "sport": "NHL",
+  "event": "Buffalo Sabres v Edmonton Oilers",
+  "market": "Totals",
+  "selection": "Over 6.5",
+  "book": "LiveScore Bet",
+  "odds": 2.25,
+  "fair": 2.01,
+  "edge": 12.0,
+  "books": 7,
+  "start": "2026-12-11T00:10:00Z",
+  "seen": "2026-12-10T21:36:30.353399+00:00"
  }
 ]

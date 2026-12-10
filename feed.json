@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-10T01:16:01.835405+00:00",
+ "updated": "2026-12-10T21:36:30.355415+00:00",
  "scanned": {
-  "events": 64,
-  "selections": 149,
+  "events": 67,
+  "selections": 166,
   "sports": 7,
   "by_market": {
-   "h2h": 91,
-   "totals": 56,
-   "spreads": 2
+   "h2h": 106,
+   "totals": 60
   },
   "stale_dropped": 0
  },
@@ -50,6 +49,46 @@
  },
  "bets": [
   {
+   "sport": "NFL",
+   "market": "Match odds",
+   "event": "Seattle Seahawks v New York Giants",
+   "start": "2026-12-13T21:25:00Z",
+   "selection": "New York Giants",
+   "book": "Unibet (UK)",
+   "odds": 4.3,
+   "fair": 4.2,
+   "books": 15,
+   "detected": "2026-12-10T21:36:29.837874+00:00",
+   "link": "https://www.unibet.co.uk/betting/odds/americanfootball/nfl/seattle-seahawks-vs-new-york-giants/f2daa08279562ce88ee0f3f1d37d59a2"
+  },
+  {
+   "sport": "International Twenty20",
+   "market": "Match odds",
+   "event": "South Africa v Bangladesh",
+   "start": "2026-12-12T16:00:00Z",
+   "selection": "Bangladesh",
+   "book": "LiveScore Bet",
+   "odds": 4.3,
+   "fair": 4.02,
+   "books": 9,
+   "detected": "2026-12-10T21:36:30.111473+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/cricket/international-twenty20/south-africa-bangladesh/SBTE_2_1030143003",
+   "also": [
+    {
+     "book": "Virgin Bet",
+     "odds": 4.3
+    },
+    {
+     "book": "Grosvenor",
+     "odds": 4.25
+    },
+    {
+     "book": "William Hill",
+     "odds": 4.2
+    }
+   ]
+  },
+  {
    "sport": "One Day Internationals",
    "market": "Match odds",
    "event": "India v Sri Lanka",
@@ -59,8 +98,27 @@
    "odds": 5.5,
    "fair": 5.39,
    "books": 12,
-   "detected": "2026-12-10T01:16:01.706212+00:00",
+   "detected": "2026-12-10T21:36:30.185283+00:00",
    "link": "https://skybet.com/?modules=betslip&action=addAffiliateSelection&bssId=7337&bsmId=930.401780313"
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Utah Mammoth v St Louis Blues",
+   "start": "2026-12-11T02:10:00Z",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.25,
+   "fair": 2.11,
+   "books": 7,
+   "detected": "2026-12-10T21:36:30.354436+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/utah-mammoth-st-louis-blues/SBTE_2_1028410042",
+   "also": [
+    {
+     "book": "Virgin Bet",
+     "odds": 2.25
+    }
+   ]
   },
   {
    "sport": "NHL",
@@ -68,22 +126,12 @@
    "event": "Buffalo Sabres v Edmonton Oilers",
    "start": "2026-12-11T00:10:00Z",
    "selection": "Over 6.5",
-   "book": "Virgin Bet",
-   "odds": 2.25,
-   "fair": 2.05,
+   "book": "Grosvenor",
+   "odds": 2.14,
+   "fair": 2.01,
    "books": 7,
-   "detected": "2026-12-10T01:16:01.832871+00:00",
-   "link": "https://www.virginbet.com/sports/ice-hockey/nhl/buffalo-sabres-edmonton-oilers/SBTE_2_1028410039",
-   "also": [
-    {
-     "book": "LiveScore Bet",
-     "odds": 2.25
-    },
-    {
-     "book": "Grosvenor",
-     "odds": 2.12
-    }
-   ]
+   "detected": "2026-12-10T21:36:30.353404+00:00",
+   "link": "https://www.grosvenorcasinos.com/sport#event/1028410039"
   },
   {
    "sport": "NHL",
@@ -92,19 +140,57 @@
    "start": "2026-12-11T02:10:00Z",
    "selection": "Over 6.5",
    "book": "LiveScore Bet",
-   "odds": 2.18,
-   "fair": 2.0,
-   "books": 8,
-   "detected": "2026-12-10T01:16:01.834324+00:00",
+   "odds": 2.12,
+   "fair": 2.01,
+   "books": 7,
+   "detected": "2026-12-10T21:36:30.354279+00:00",
    "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/vancouver-canucks-nashville-predators/SBTE_2_1028410047",
    "also": [
     {
      "book": "Virgin Bet",
-     "odds": 2.18
+     "odds": 2.12
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Montr\u00e9al Canadiens v Anaheim Ducks",
+   "start": "2026-12-11T00:10:00Z",
+   "selection": "Under 6.5",
+   "book": "William Hill",
+   "odds": 2.1,
+   "fair": 2.0,
+   "books": 8,
+   "detected": "2026-12-10T21:36:30.353062+00:00",
+   "link": "https://sports.williamhill.com/betting/en-gb/ice-hockey/OB_EV40544275/anaheim-ducks-montreal-canadiens",
+   "also": [
+    {
+     "book": "888sport",
+     "odds": 2.1
     },
     {
-     "book": "Grosvenor",
-     "odds": 2.07
+     "book": "LeoVegas",
+     "odds": 2.05
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Montr\u00e9al Canadiens v Anaheim Ducks",
+   "start": "2026-12-11T00:10:00Z",
+   "selection": "Over 6.5",
+   "book": "Virgin Bet",
+   "odds": 1.91,
+   "fair": 1.82,
+   "books": 8,
+   "detected": "2026-12-10T21:36:30.353036+00:00",
+   "link": "https://www.virginbet.com/sports/ice-hockey/nhl/montreal-canadiens-anaheim-ducks/SBTE_2_1028410037",
+   "also": [
+    {
+     "book": "LiveScore Bet",
+     "odds": 1.91
     }
    ]
   },
@@ -116,50 +202,14 @@
    "selection": "Over 6.5",
    "book": "LiveScore Bet",
    "odds": 2.1,
-   "fair": 1.94,
-   "books": 9,
-   "detected": "2026-12-10T01:16:01.833829+00:00",
+   "fair": 2.01,
+   "books": 7,
+   "detected": "2026-12-10T21:36:30.353978+00:00",
    "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/florida-panthers-pittsburgh-penguins/SBTE_2_1028410034",
    "also": [
     {
      "book": "Virgin Bet",
      "odds": 2.1
-    },
-    {
-     "book": "Grosvenor",
-     "odds": 2.0
-    }
-   ]
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Montr\u00e9al Canadiens v Anaheim Ducks",
-   "start": "2026-12-11T00:10:00Z",
-   "selection": "Over 6.5",
-   "book": "Grosvenor",
-   "odds": 1.94,
-   "fair": 1.82,
-   "books": 10,
-   "detected": "2026-12-10T01:16:01.832349+00:00",
-   "link": "https://www.grosvenorcasinos.com/sport#event/1028410037"
-  },
-  {
-   "sport": "NHL",
-   "market": "Totals",
-   "event": "Seattle Kraken v Washington Capitals",
-   "start": "2026-12-11T02:40:00Z",
-   "selection": "Over 6.5",
-   "book": "Grosvenor",
-   "odds": 2.04,
-   "fair": 1.92,
-   "books": 9,
-   "detected": "2026-12-10T01:16:01.834749+00:00",
-   "link": "https://www.grosvenorcasinos.com/sport#event/1028410001",
-   "also": [
-    {
-     "book": "Casumo",
-     "odds": 2.0
     }
    ]
   },
@@ -171,9 +221,9 @@
    "selection": "Under 6.5",
    "book": "William Hill",
    "odds": 1.91,
-   "fair": 1.84,
+   "fair": 1.85,
    "books": 7,
-   "detected": "2026-12-10T01:16:01.832904+00:00",
+   "detected": "2026-12-10T21:36:30.353414+00:00",
    "link": "https://sports.williamhill.com/betting/en-gb/ice-hockey/OB_EV40544276/edmonton-oilers-buffalo-sabres",
    "also": [
     {
@@ -18726,6 +18776,60 @@
    "stake": 10.0,
    "profit": -10.0,
    "won": false
+  },
+  {
+   "pick_id": "9d1fd3f54c81ab258ef6e2ffb752b346|ladbrokes_uk|h2h|San Jose Sharks",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "Los Angeles Kings v San Jose Sharks",
+   "market": "Match odds",
+   "date": "2026-12-10",
+   "detected": "2026-12-08T22:11:50.172486+00:00",
+   "selection": "San Jose Sharks",
+   "book": "Ladbrokes",
+   "odds": 2.8,
+   "fair": 2.73,
+   "edge": 2.56,
+   "books": 9,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "loss",
+   "stake": 10.0,
+   "profit": -10.0,
+   "won": false
+  },
+  {
+   "pick_id": "9d1fd3f54c81ab258ef6e2ffb752b346|virginbet|totals|Over 6.5",
+   "sport": "NHL",
+   "league": "icehockey_nhl",
+   "event": "Los Angeles Kings v San Jose Sharks",
+   "market": "Totals",
+   "date": "2026-12-10",
+   "detected": "2026-12-09T19:39:15.837265+00:00",
+   "selection": "Over 6.5",
+   "book": "Virgin Bet",
+   "odds": 2.23,
+   "fair": 2.11,
+   "edge": 5.69,
+   "books": 7,
+   "close": 0,
+   "close_books": 0,
+   "close_minutes": null,
+   "close_status": "missed_window",
+   "close_attempts": 0,
+   "model_version": "1.0",
+   "scanner_config": "cfg-e8080b68",
+   "min_edge_at_detection": 2.0,
+   "status": "win",
+   "stake": 10.0,
+   "profit": 12.3,
+   "won": true
   }
  ]
 }
