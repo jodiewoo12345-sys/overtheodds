@@ -1,19 +1,6 @@
 [
  {
   "sport": "NHL",
-  "event": "Vancouver Canucks v Dallas Stars",
-  "market": "Match odds",
-  "selection": "Vancouver Canucks",
-  "book": "Paddy Power",
-  "odds": 3.9,
-  "fair": 3.44,
-  "edge": 13.4,
-  "books": 7,
-  "start": "2026-12-06T03:10:00Z",
-  "seen": "2026-12-04T19:35:15.347929+00:00"
- },
- {
-  "sport": "NHL",
   "event": "San Jose Sharks v Seattle Kraken",
   "market": "Totals",
   "selection": "Over 6.5",
