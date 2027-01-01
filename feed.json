@@ -1,10 +1,13 @@
 {
- "updated": "2026-12-31T18:22:51.716586+00:00",
+ "updated": "2027-01-01T14:09:04.117242+00:00",
  "scanned": {
-  "events": 0,
-  "selections": 0,
-  "sports": 0,
-  "by_market": {},
+  "events": 32,
+  "selections": 102,
+  "sports": 6,
+  "by_market": {
+   "h2h": 62,
+   "totals": 40
+  },
   "stale_dropped": 0
  },
  "model_version": "1.0",
@@ -44,7 +47,105 @@
    "betdaq"
   ]
  },
- "bets": [],
+ "bets": [
+  {
+   "sport": "NFL",
+   "market": "Match odds",
+   "event": "Cleveland Browns v Indianapolis Colts",
+   "start": "2027-01-03T18:01:00Z",
+   "selection": "Indianapolis Colts",
+   "book": "Betway",
+   "odds": 3.75,
+   "fair": 3.56,
+   "books": 17,
+   "detected": "2027-01-01T14:09:03.676202+00:00",
+   "link": "https://betway.com/en/sports/evt/17665389"
+  },
+  {
+   "sport": "NBA",
+   "market": "Match odds",
+   "event": "Detroit Pistons v Orlando Magic",
+   "start": "2027-01-02T00:40:00Z",
+   "selection": "Orlando Magic",
+   "book": "LiveScore Bet",
+   "odds": 3.35,
+   "fair": 3.28,
+   "books": 19,
+   "detected": "2027-01-01T14:09:03.743237+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/basketball/nba/detroit-pistons-orlando-magic/SBTE_2_1028754282",
+   "also": [
+    {
+     "book": "Virgin Bet",
+     "odds": 3.35
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Pittsburgh Penguins v Minnesota Wild",
+   "start": "2027-01-01T23:10:00Z",
+   "selection": "Over 6.5",
+   "book": "LiveScore Bet",
+   "odds": 2.18,
+   "fair": 2.0,
+   "books": 9,
+   "detected": "2027-01-01T14:09:04.116780+00:00",
+   "link": "https://www.livescorebet.com/uk/sports/ice-hockey/nhl/pittsburgh-penguins-minnesota-wild/SBTE_2_1028449569",
+   "also": [
+    {
+     "book": "Virgin Bet",
+     "odds": 2.18
+    },
+    {
+     "book": "Grosvenor",
+     "odds": 2.07
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "Anaheim Ducks v New Jersey Devils",
+   "start": "2027-01-01T21:10:00Z",
+   "selection": "Over 6.5",
+   "book": "Virgin Bet",
+   "odds": 1.98,
+   "fair": 1.86,
+   "books": 10,
+   "detected": "2027-01-01T14:09:04.116180+00:00",
+   "link": "https://www.virginbet.com/sports/ice-hockey/nhl/anaheim-ducks-new-jersey-devils/SBTE_2_1028449584",
+   "also": [
+    {
+     "book": "LiveScore Bet",
+     "odds": 1.98
+    },
+    {
+     "book": "Casumo",
+     "odds": 1.91
+    }
+   ]
+  },
+  {
+   "sport": "NHL",
+   "market": "Totals",
+   "event": "San Jose Sharks v Philadelphia Flyers",
+   "start": "2027-01-01T21:10:00Z",
+   "selection": "Over 6.5",
+   "book": "Virgin Bet",
+   "odds": 2.28,
+   "fair": 2.21,
+   "books": 7,
+   "detected": "2027-01-01T14:09:04.116471+00:00",
+   "link": "https://www.virginbet.com/sports/ice-hockey/nhl/san-jos%C3%A9-sharks-philadelphia-flyers/SBTE_2_1028449576",
+   "also": [
+    {
+     "book": "LiveScore Bet",
+     "odds": 2.28
+    }
+   ]
+  }
+ ],
  "results": [
   {
    "sport": "ATP Japan Open",
